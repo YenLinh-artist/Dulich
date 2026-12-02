@@ -1,0 +1,77 @@
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100%;
+  background: #073605;
+}
+
+.journey {
+  position: relative;
+  width: 100%;
+  min-height: 720px;
+  height: 100svh;
+  overflow: hidden;
+  background:
+    url("Dulich-main/Thành phần design/Frame 19.png")
+    center center / 100% 100% no-repeat;
+}
+
+.journey__back {
+  position: absolute;
+  z-index: 5;
+  left: 0;
+  top: 0;
+  width: 7%;
+  height: 9%;
+  background: transparent;
+  text-decoration: none;
+}
+
+.route {
+  width: 100%;
+  height: calc(100vw * 768 / 1098);
+  background:
+    url("Dulich-main/Thành phần design/Frame 23.png")
+    center center / 100% 100% no-repeat;
+}
+
+.heritage {
+  width: 100%;
+  height: calc(100vw * 768 / 995);
+  background:
+    url("Dulich-main/Thành phần design/Frame 25.png")
+    center center / 100% 100% no-repeat;
+}
+
+.experience {
+  position: relative;
+  width: 100%;
+  height: calc(100vw * 768 / 1229);
+  min-height: 720px;
+  background:
+    url("Dulich-main/Thành phần design/Frame 17.png")
+    center center / 100% 100% no-repeat;
+}
+
+.experience__register {
+  position: absolute;
+  z-index: 5;
+  left: 39.8%;
+  bottom: 3.5%;
+  width: 21.5%;
+  height: 7.2%;
+  background: transparent;
+  text-decoration: none;
+}
+
+@media (max-width: 760px) {
+  .journey {
+    min-height: 600px;
+    background-size: auto 100%;
+  }
+}

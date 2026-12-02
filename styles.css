@@ -1,0 +1,55 @@
+:root {
+  --red: #a72421;
+  --cream: #fffaf1;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: var(--cream);
+  font-family: "Noto Serif", Georgia, serif;
+}
+
+.hero {
+  position: relative;
+  width: 100%;
+  min-height: 720px;
+  height: 100svh;
+  max-height: 900px;
+  overflow: hidden;
+  background:
+    url("Dulich-main/Thành phần design/Frame 26 gốc.png")
+    center top / 100% 100% no-repeat,
+    var(--cream);
+}
+
+.hero-link {
+  position: absolute;
+  z-index: 20;
+  left: 21%;
+  bottom: 19.2%;
+  width: 165px;
+  height: 48px;
+  cursor: pointer;
+}
+
+.nav,
+.hero__content,
+.preview {
+  display: none;
+}
+
+@media (max-width: 760px) {
+  .hero {
+    min-height: 600px;
+    height: 100svh;
+    background-size: auto 100%;
+  }
+}

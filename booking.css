@@ -1,0 +1,55 @@
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100%;
+  background: #073605;
+}
+
+.booking {
+  position: relative;
+  width: 768px;
+  height: 960px;
+  margin: 0 auto;
+  overflow: hidden;
+  background:
+    url("Dulich-main/Thành phần design/Frame 18 chuẩn.png")
+    0 0 / 768px 960px no-repeat;
+}
+
+.booking__back {
+  position: absolute;
+  z-index: 5;
+  left: 2%;
+  top: 2%;
+  width: 7%;
+  height: 7%;
+  border-radius: 50%;
+  background: transparent;
+  text-decoration: none;
+}
+
+.costumes {
+  width: 100%;
+  height: calc(100vw * 768 / 1229);
+  min-height: 720px;
+  background:
+    url("Dulich-main/Thành phần design/Frame 16.png")
+    center center / 100% 100% no-repeat;
+}
+
+@media (max-width: 768px) {
+  .booking {
+    width: 100%;
+    height: calc(100vw * 960 / 768);
+    background-size: 100% 100%;
+  }
+
+  .costumes {
+    min-height: 600px;
+  }
+}

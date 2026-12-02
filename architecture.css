@@ -1,0 +1,77 @@
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100%;
+}
+
+.architecture {
+  position: relative;
+  width: 100%;
+  min-height: 720px;
+  height: 100svh;
+  overflow: hidden;
+  background:
+    url("Dulich-main/Thành phần design/Frame 13.png")
+    center center / 100% 100% no-repeat;
+}
+
+.carousel,
+.carousel__arrow,
+.back,
+.explore {
+  position: absolute;
+  border: 0;
+  background: transparent;
+  color: transparent;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.carousel {
+  inset: 0;
+  z-index: 5;
+}
+
+.carousel__arrow {
+  top: 57.5%;
+  width: 5.3%;
+  height: 8.2%;
+  border-radius: 50%;
+}
+
+.carousel__arrow--left {
+  left: 5.2%;
+}
+
+.carousel__arrow--right {
+  right: 5.2%;
+}
+
+.back {
+  z-index: 6;
+  left: 3.7%;
+  top: 6.2%;
+  width: 5.2%;
+  height: 7.5%;
+  border-radius: 50%;
+}
+
+.explore {
+  z-index: 6;
+  left: 43.4%;
+  bottom: 5.6%;
+  width: 13.9%;
+  height: 6.8%;
+}
+
+@media (max-width: 760px) {
+  .architecture {
+    min-height: 600px;
+    background-size: auto 100%;
+  }
+}
