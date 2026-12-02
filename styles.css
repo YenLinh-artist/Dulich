@@ -20,23 +20,30 @@ body {
 .hero {
   position: relative;
   width: 100%;
-  min-height: 720px;
   height: 100svh;
-  max-height: 900px;
   overflow: hidden;
   background:
     url("Dulich-main/Thành phần design/Frame 26 gốc.png")
-    center top / 100% 100% no-repeat,
+    center center / 100% 100% no-repeat,
     var(--cream);
 }
 
 .hero-link {
   position: absolute;
   z-index: 20;
-  left: 21%;
-  bottom: 19.2%;
-  width: 165px;
-  height: 48px;
+  left: 16.8%;
+  bottom: 21.5%;
+  width: 172px;
+  height: 52px;
+  display: grid;
+  place-items: center;
+  color: #fffaf0;
+  background: #a72421;
+  border: 1px solid rgba(255, 240, 190, 0.55);
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: .02em;
   cursor: pointer;
 }
 

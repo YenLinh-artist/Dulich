@@ -1,6 +1,12 @@
 const menuButton = document.querySelector(".menu-toggle");
 const menu = document.querySelector(".nav__links");
 
+const heroLink = document.querySelector(".hero-link");
+heroLink?.addEventListener("click", (event) => {
+  event.preventDefault();
+  window.location.assign("architecture.html");
+});
+
 menuButton?.addEventListener("click", () => {
   const isOpen = menu.classList.toggle("open");
   menuButton.setAttribute("aria-expanded", String(isOpen));
